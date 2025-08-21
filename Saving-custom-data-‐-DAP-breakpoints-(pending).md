@@ -2,7 +2,7 @@ You can use the config functions `save_extra_data` and `restore_extra_data` to s
 
 As an example, here's how you could save DAP breakpoints:
 
-```
+```lua
     ---@module "auto-session"
     ---@type AutoSession.Config
     local opts = {
