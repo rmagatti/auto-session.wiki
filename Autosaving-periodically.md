@@ -4,7 +4,7 @@ If you want to save your session on more than just exit, you could do something 
 local timer = vim.loop.new_timer()
 timer:start(0, 300000, vim.schedule_wrap(
   function()
-    require('auto-session').AutoSaveSession() 
+    require('auto-session').auto_save_session() 
   end
 ))
 ```
